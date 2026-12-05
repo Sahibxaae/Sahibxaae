@@ -1,82 +1,67 @@
-<img align="center" alt="Banner" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
+<div align="center">
 
-<h1 align="left">
-  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" />
-  Hi, I'm <strong>Mohamed Sahib</strong>
-</h1>
+# Mohamed Sahib
 
-<h3>Frontend Developer | Specialized in React & Next.js</h3>
+### Full-Stack Web Developer · Exploring Artificial Intelligence
 
-<div align="left">
-  <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
+Building modern web applications, real-time experiences and practical digital solutions.
 
-  <p>
-    I am a results-driven <strong>Frontend Developer</strong> with a deep focus on building performant, SEO-friendly web applications using the <strong>MERN stack</strong> and <strong>Next.js</strong>. 
-  </p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-18181b?style=for-the-badge&logo=githubpages&logoColor=white)](https://Sahibxaae.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-sahib/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedsahib.xaae@gmail.com)
 
-  <p>
-    I specialize in turning complex requirements into seamless digital experiences, with a particular interest in <strong>state management, UI/UX optimization, and scalable architecture</strong>. Currently, I am delivering full-stack solutions for local business clients and refining my expertise in modern web standards.
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/📍_Tamil_Nadu,_India-1e1e2e?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/🤝_Open_to_Opportunities-1e1e2e?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/🚀_Learning_Advanced_Next.js-1e1e2e?style=for-the-badge" />
-  </p>
-
-<h3>🌐 Connect with Me</h3>
-  
-<p align="left">
-  <a href="mailto:mohamedsahib.xaae@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohamed-sahib/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Sahibxaae">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-  <img src="https://komarev.com/ghpvc/?username=Sahibxaae&style=flat-square&color=blue" alt="Profile Visit"/>
 </div>
 
-<br clear="all" />
+## About me
 
-## 🛠️ Core Stack
-<p align="center">
-<table>
-<tr>
-<td width="50%" align="center">
-<h3>💻 Languages</h3>
- <img src="https://skillicons.dev/icons?i=js,typescript,html,css,python,c" />
-<br/><br/>
-</td>
+I'm a web developer from Tamil Nadu, India, focused on building responsive interfaces, reliable APIs and real-time applications. I enjoy turning ideas into useful products with modern JavaScript technologies.
 
-<td width="50%" align="center">
-   <h3>📚 Frameworks & UI</h3>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,nodejs,express" />
-</td>
+- Building full-stack applications with React, TypeScript, Node.js and Express.
+- Working with real-time communication using Socket.IO and WebRTC.
+- Currently learning **Artificial Intelligence (AI)** and exploring how to integrate AI into web applications.
+- Interested in practical products, clean UI and better user experiences.
 
-</tr>
-<tr>
-<td width="50%" align="center">
-  <h3>🗄️ Databases</h3>
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,firebase" />
-<br/><br/>
-</td>
+## Technology stack
 
-<td width="50%" align="center">
-    <h3>🧰 Tools</h3>
-    <img src="https://skillicons.dev/icons?i=git,figma,vscode,postman,vercel" />
-</td>
-</tr>
-</table>
-</p>
-
-## 📊 Stats & Contributions
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | React · Next.js · TypeScript · JavaScript · Tailwind CSS · HTML · CSS |
+| Backend | Node.js · Express · REST APIs |
+| Databases & services | MongoDB · Mongoose · Supabase |
+| Real-time | Socket.IO · WebRTC |
+| Tooling | Git · GitHub · Vite · Postman |
+| Currently learning | Artificial Intelligence · LLM fundamentals · AI-powered application development |
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sahibxaae&show_icons=true&theme=tokyonight" alt="Stats" height="180" />
-  <img src="https://streak-stats.demolab.com?user=Sahibxaae&theme=tokyonight&hide_border=true" alt="Streak" height="180" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,nodejs,express,mongodb,supabase,git,github,vite,postman&perline=8" alt="Technology stack" />
+</div>
+
+## Featured projects
+
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| **[VibeMingle](https://github.com/Sahibxaae/vibe-mingle)** | Real-time one-to-one video and text chat application. | React, TypeScript, Socket.IO, WebRTC, Express |
+| **[Crowdfunding Transparency](https://github.com/Sahibxaae/crowdfunding)** | Full-stack platform for transparent tracking of campaign income and expenses. | React, Node.js, Express, MongoDB, Recharts |
+| **[Developer Portfolio](https://github.com/Sahibxaae/portfolio)** | Personal portfolio showcasing my development work and skills. | React, TypeScript, Tailwind CSS, Vite |
+| **[Finance Tracker](https://github.com/Sahibxaae/Finance-tracker)** | Personal finance tracking application with data visualization. | React, Recharts, Vite |
+
+## Current learning journey
+
+I'm expanding beyond traditional web development into AI. My next goal is to understand how large language models work, explore AI APIs and build useful AI-powered features into full-stack applications.
+
+## GitHub activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sahibxaae&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Sahibxaae&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" height="165" />
+</div>
+
+---
+
+<div align="center">
+
+**Build. Learn. Improve. Repeat.**
+
+Open to developer opportunities and collaborations.
+
 </div>
